@@ -11,3 +11,4 @@ AI_Project_2026/processed/
 *.joblib
 *.npy
 *.npz
+.gitignore
