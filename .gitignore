@@ -27,7 +27,6 @@ processed/*
 # Streamlit & Env
 # ========================
 .streamlit/secrets.toml
-.env
 .venv/
 venv/
 env/
@@ -40,3 +39,4 @@ __pycache__/
 .ipynb_checkpoints/
 *.log
 .gitignore
+node_modules
